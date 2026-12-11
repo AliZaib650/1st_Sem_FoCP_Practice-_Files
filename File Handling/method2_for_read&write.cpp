@@ -11,7 +11,7 @@ int main() {
     out << "My name is Ali Zaib\n";
     out << "I am an undergraduate Student at NUST.\n";
     out << "My CMS ID is 597413.\n";
-    out << "I am currently Studying Computer Science.";
+    out << "I am currently Studying Computer Science.\n";
     out.close();
 
     // Reading from the file
