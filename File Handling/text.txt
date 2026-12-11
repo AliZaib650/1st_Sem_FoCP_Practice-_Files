@@ -1,1 +1,4 @@
-Ali Zaib
+My name is Ali Zaib
+I am an undergraduate Student at NUST.
+My CMS ID is 597413.
+I am currently Studying Computer Science.
