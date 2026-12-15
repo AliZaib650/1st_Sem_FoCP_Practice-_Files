@@ -44,7 +44,7 @@ int main()
     cout << "\nCHARACTER VARIABLE" << endl;
     cout << "NEW Value: " << grade << endl;
     cout << "Address: " << static_cast<void*>(&grade) << endl;
-    cout << "Value through Pointer: " << *p3 << endl
+    cout << "Value through Pointer: " << *p3 << endl;
 
     return 0;
 }
