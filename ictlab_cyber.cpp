@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <cctype> 
 
 using namespace std;
 
@@ -14,25 +15,16 @@ int main() {
     cin >> key;
 
     for (int i = 0; i < plaintext.length(); i++) {
-        char ch = plaintext[i];
+        // Convert character to lowercase immediately
+        char ch = tolower(plaintext[i]);
 
-        // Keep and print spaces
-        if (ch == ' ') {
-            ciphertext += ' ';
-        }
-        // Convert uppercase A-Z to same lowercase result
-        else if (ch >= 'A' && ch <= 'Z') {
-            int originalLetter = static_cast<int>(ch) - 65;
-            char encryptedLetter = static_cast<char>((originalLetter + key) % 26 + 97);
-            ciphertext += encryptedLetter;
-        }
-        // Convert lowercase a-z to same lowercase result
-        else if (ch >= 'a' && ch <= 'z') {
+        // Handle all letters (now guaranteed to be lowercase)
+        if (ch >= 'a' && ch <= 'z') {
             int originalLetter = static_cast<int>(ch) - 97;
             char encryptedLetter = static_cast<char>((originalLetter + key) % 26 + 97);
             ciphertext += encryptedLetter;
-        }
-        // Keep any other characters unchanged
+        } 
+        // Keep spaces and other characters unchanged
         else {
             ciphertext += ch;
         }
