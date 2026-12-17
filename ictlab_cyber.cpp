@@ -23,7 +23,7 @@ int main() {
             int originalLetter = static_cast<int>(ch) - 97;
             char encryptedLetter = static_cast<char>((originalLetter + key) % 26 + 97);
             ciphertext += encryptedLetter;
-        } 
+        }
         // Keep spaces and other characters unchanged
         else {
             ciphertext += ch;
